@@ -1,0 +1,31 @@
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+
+        default_layer {
+            bindings = <
+                &kp F1    &kp F2    &kp F3    &kp F4    &kp F5    &kp F6
+                &kp GRAVE &kp ESC   &kp N1    &kp N2    &kp N3    &kp N4    &kp N5
+                &kp CAPS  &kp TAB   &kp Q     &kp W     &kp E     &kp R     &kp T
+                &kp F7    &mo 1     &kp A     &kp S     &kp D     &kp F     &kp G
+                &kp F8    &kp LSHFT &kp Z     &kp X     &kp C     &kp V     &kp B
+                &kp PSCRN &kp LCTRL &kp LGUI  &kp SPACE &kp LALT  &kp BSPC  &kp RET
+            >;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+        };
+
+        fn_layer {
+            bindings = <
+                &kp F1        &kp F2        &kp F3        &kp F4       &kp F5       &kp F6
+                &kp F7        &kp F8        &kp F9        &kp F10      &kp F11      &kp F12      &kp C_MUTE
+                &kp C_VOL_UP  &kp C_VOL_DN  &kp C_PREV    &kp C_NEXT   &kp C_PP     &kp LEFT     &kp DOWN
+                &kp UP        &kp DOWN      &kp HOME      &kp END      &kp PG_UP    &kp PG_DN    &kp INS
+                &kp DEL       &kp LSHFT     &kp LCTRL     &kp LALT     &kp LGUI     &kp BSPC     &kp RET
+                &bootloader   &sys_reset    &kp SPACE     &kp SPACE    &kp SPACE    &kp SPACE    &kp SPACE
+            >;
+        };
+    };
+};

@@ -1,0 +1,6 @@
+if SHIELD_CHOC41_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "Choc41"
+
+endif
